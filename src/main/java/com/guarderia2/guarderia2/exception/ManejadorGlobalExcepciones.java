@@ -1,7 +1,5 @@
 package com.guarderia2.guarderia2.exception;
 
-import com.guarderia2.guarderia2.controller.NinosController;
-import org.apache.coyote.Response;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -34,5 +32,4 @@ public class ManejadorGlobalExcepciones {
     public ResponseEntity<String> errorGeneral(Exception ex) {
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body("Se ha producido un error interno. Por favor vuelva a intentarlo mas tarde.");
     }
-
 }

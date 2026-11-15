@@ -1,4 +1,4 @@
-package com.guarderia2.guarderia2.controller;
+package com.guarderia2.guarderia2.controller.api;
 
 import com.guarderia2.guarderia2.entity.NinosHasUsuario;
 import com.guarderia2.guarderia2.service.NinosHasUsuarioService;

@@ -22,6 +22,9 @@ public class TipoDocumentoService {
     public TipoDocumento guardar(TipoDocumento tipo) {
         return repository.save(tipo);
     }
+    public TipoDocumento buscarPorId(Integer id){
+        return repository.findById(id).orElse(null);
+    }
 
 
 }

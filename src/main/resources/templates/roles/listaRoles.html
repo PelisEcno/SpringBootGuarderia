@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lista - Roles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+</head>
+<body>
+    <h1>Listado de roles</h1>
+
+    <table class="table table-striped-columns" data-bs-theme="dark">
+        <thead>
+        <tr>
+            <th>ID Rol</th>
+            <th>Descripcion</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <tr th:each="n : ${roles}">
+                <td th:text="${n.idRol}"></td>
+                <td th:text="${n.nombreRol}"></td>
+                <td><a class="btn-solid theme-primary" th:href="@{/roles/editar/{id}(id=${n.idRol})}" role="button">Editar</a></td>
+            </tr>
+        </tr>
+        </tbody>
+    </table>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>

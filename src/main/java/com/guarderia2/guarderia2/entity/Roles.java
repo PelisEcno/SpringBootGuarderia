@@ -5,16 +5,15 @@ import lombok.Getter;
 import lombok.Setter;
 
 @Entity
-@Table(name = "roles")
+@Table(name="roles")
 @Getter
 @Setter
 public class Roles {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "id_rol")
-    private int idRol;
+    @Column(name="id_rol")
+    private Integer idRol;
 
-    @Column(name = "nombre_rol")
+    @Column(name="nombre_rol")
     private String nombreRol;
 }

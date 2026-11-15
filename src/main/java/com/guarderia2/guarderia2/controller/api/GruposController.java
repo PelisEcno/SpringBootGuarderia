@@ -1,15 +1,11 @@
-package com.guarderia2.guarderia2.controller;
+package com.guarderia2.guarderia2.controller.api;
 
 import com.guarderia2.guarderia2.entity.Grupos;
 import com.guarderia2.guarderia2.service.GruposService;
 import jakarta.validation.Valid;
-import lombok.Value;
-import org.apache.coyote.BadRequestException;
-import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.client.HttpClientErrorException;
 
 import java.util.List;
 

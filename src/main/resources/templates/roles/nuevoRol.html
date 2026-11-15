@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${roles.idRol == null} ? 'Nuevo - ROL' : 'Editar - ROL' "></title>
+</head>
+<body>
+    <h1 th:text="${roles.idRol == null} ? 'Agregar nuevo Rol' : 'Editar Rol' "></h1>
+    <form th:action="@{/roles/guardar}" th:object="${roles}" method="post">
+        <input type="hidden" th:field="*{idRol}">
+        <label for="nombreRol" >Nombre Rol</label>
+        <input type="text" id="nombreRol" th:field="*{nombreRol}">
+        <button th:text="${roles.idRol == null} ? 'Insertar' : 'Buscar' " type="submit"></button>
+    </form>
+</body>
+</html>

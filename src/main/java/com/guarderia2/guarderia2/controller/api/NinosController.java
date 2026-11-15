@@ -1,9 +1,8 @@
-package com.guarderia2.guarderia2.controller;
+package com.guarderia2.guarderia2.controller.api;
 
 import com.guarderia2.guarderia2.entity.Ninos;
 import com.guarderia2.guarderia2.service.NinosService;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

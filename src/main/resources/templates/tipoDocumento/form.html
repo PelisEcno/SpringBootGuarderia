@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nuevo tipo documento</title>
+</head>
+<body>
+    <h1 th:text="${tipo.idTipoDocumento == null} ? 'Nuevo Tipo De Documento' : 'Editar Tipo De Documento' "></h1>
+    <form th:action="@{/tipos-documento/guardar}" th:object="${tipo}" method="post" >
+        <input type="hidden" th:field="*{idTipoDocumento}">
+
+        <label for="descripcionTipo">Descripción</label>
+        <input type="text" th:field="*{descripcionTipo}" required>
+
+        <button type="submit">Guardar</button>
+        <a th:href="@{/tipos-documento}">Cancelar</a>
+    </form>
+</body>
+</html>
